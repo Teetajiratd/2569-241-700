@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สร้างบัญชี</title>
+</head>
+<body>
+  <main><h1>สร้างบัญชี</h1></main>
+  <p>ด้วยบัญชี Converse ของคุณ คุณจะเพลิดเพลินกับการจัดส่งฟรีและการคืนสินค้า การชำระเงินที่รวดเร็วขึ้น และประสบการณ์ที่เป็นส่วนตัวมากขึ้น คุณยังสามารถบันทึกรายการโปรดของคุณขณะซื้อสินค้า และเข้าถึงสินค้าออกใหม่และข้อเสนอพิเศษได้อีกด้วย</p>
+  <p>กรุณากรอกข้อมูลของคุณ</p>
+  <div>
+  <label for="fname">ชื่อจริง</label>
+  </div>
+  <input type="text" id="fname" name="fname">
+  <div>
+  <label for="lname">นามสกุล</label>
+  </div>
+  <input type="text" id="lname" name="lname">
+  </div>
+<div>
+<label for="gender">เพศ </label>
+<input type="radio" id="male" name="gender" value="male">ชาย
+<input type="radio" id="female" name="gender" value="female">หญิง
+<input type="radio" id="other" name="gender" value="other">อื่นๆ
+<div>
+<label for="Phonenumber">เบอร์โทรศัพท์ </label>
+</div>
+<div>
+<input type="text" id="Phonenumber" name="Phonenumber">
+</div>
+<div>
+<label for="birthday">วัน/เดือน/ปีเกิด</label>
+</div>
+<div>
+<input
+    type="text"
+    id="birthday"
+    name="birthday"
+    placeholder="วว/ดด/ปปปป"
+    maxlength="10"
+>
+</div>
+<div>
+<label for="email">อีเมล </label>
+</div>
+<div>
+<input type="email" id="email" name="email">  
+</div>
+<div>
+<label for="password">รหัสผ่าน </label>
+</div>
+<div>
+<input type="password" id="password" name="password">
+</div>
+<div>
+<label for="confirm_password">ยืนยันรหัสผ่าน </label>
+</div>
+<div>
+<input type="password" id="confirm_password" name="confirm_password"> 
+</div>
+<input type="checkbox" id="consent" name="consent" required>
+<label for="consent">ฉันยอมรับเงื่อนไขและข้อตกลง</label>
+<a href="https://converse.co.th/th/pages/terms-conditions">เงื่อนไข</a>
+<label for="consent">และ</label>
+<a href="https://converse.co.th/th/pages/privacy-policy">ความยินยอม</a>
+<div>
+<div>
+  <input type="checkbox" id="newsletter" name="newsletter">
+  <label for="newsletter">ใช่ ฉันต้องการสมัครรับข้อมูลข่าวสารเกี่ยวกับสินค้าใหม่หลากหลายรายการ โปรโมชั่น ราคาพิเศษ กิจกรรมต่าง ๆ และข้อเสนอที่น่าสนใจอื่น ๆ</label>
+</div>
+<div>
+  <input type="submit" value="สมัครสมาชิก">
+</div>
+</form>
+</body>
+</html>
